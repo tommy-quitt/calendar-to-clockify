@@ -5,3 +5,4 @@ unmatched_events.log
 .vscode/launch.json
 rules.yaml
 ignored_attendees.yaml
+log.txt
