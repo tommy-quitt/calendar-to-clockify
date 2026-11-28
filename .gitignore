@@ -6,3 +6,5 @@ unmatched_events.log
 rules.yaml
 ignored_attendees.yaml
 log.txt
+session-report-*.html
+.pytest_cache/
