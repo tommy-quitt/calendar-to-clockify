@@ -78,8 +78,21 @@ python main.py --start 2025-06-01 --end 2025-06-30 --simulate --customer Ingenio
 
 ## Configuration Files
 
-- `rules.yaml`: Maps event summaries or other criteria to Clockify project names.
+Both files hold personal data and are not tracked in git. Create them from the templates:
+
+```sh
+cp rules.yaml.example rules.yaml
+cp ignored_attendees.yaml.example ignored_attendees.yaml
+```
+
+- `rules.yaml`: (Required) Maps attendee email domains to Clockify project names. Domains are matched case-insensitively; project names must match Clockify exactly. A `#proj <ProjectName>` tag in an event description overrides these rules.
 - `ignored_attendees.yaml`: (Optional) Lists emails to ignore when every other attendee on the event is on the list, plus your own email.
+
+Example `rules.yaml`:
+```yaml
+example.com: "Example Customer"
+acme-corp.com: "Acme Corp"
+```
 
 Example `ignored_attendees.yaml`:
 ```yaml

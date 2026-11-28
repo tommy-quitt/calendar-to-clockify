@@ -1,0 +1,7 @@
+# Copy this file to rules.yaml and edit it.
+# Maps attendee email domains to Clockify project names.
+# Keys are matched case-insensitively against each attendee's email domain.
+# Values must match a project name in your Clockify workspace exactly.
+example.com: "Example Customer"
+acme-corp.com: "Acme Corp"
+subsidiary.acme.co.uk: "Acme Corp"

@@ -1,0 +1,6 @@
+# Copy this file to ignored_attendees.yaml and edit it (optional).
+# An event is skipped if every attendee other than you is on this list.
+ignored_emails:
+  - assistant@example.com
+  - family.member@example.com
+self_email: your.email@example.com
